@@ -24,6 +24,9 @@ EXPLICIT_FOOD = re.compile(
     r"\b(?:food|meal|lunch|dinner|breakfast|snacks?|refreshments?)\s+"
     r"(?:will\s+be\s+|is\s+|are\s+)?(?:provided|served|available|included|offered)\b|"
     r"\bcatered\s+(?:food|meal|lunch|dinner|breakfast)\b|"
+    # "Wed Dec 2, 9:30 am -12:30 pm (with lunch at noon)" — the meal
+    # is part of the event, not a break or a BYO note.
+    r"\bwith\s+(?:lunch|dinner|breakfast|brunch|refreshments?|snacks?|food|meal)\b|"
     r"\b(?:light\s+lunch|lunch\s+will\s+be\s+provided|pizza\s+(?:will\s+be\s+)?provided|"
     r"reception\s+(?:immediately\s+)?following|join\s+us\s+for\s+(?:lunch|dinner|breakfast|"
     r"brunch|pizza|refreshments)|(?:lunch|dinner|breakfast|brunch)\s+(?:and\s+)?"

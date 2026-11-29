@@ -160,3 +160,29 @@ def test_provide_and_joining_us_and_on_hand_are_service_context() -> None:
             "afternoon course design co-work café!",
         )
     )
+
+
+def test_with_meal_phrasing_is_explicit_food_service() -> None:
+    # Regression test for the Nov 29, 2026 audit: the published feed
+    # missed this event because "(with lunch at noon)" matched no
+    # EXPLICIT_FOOD wording and no SERVICE_CONTEXT term fell within
+    # 90 characters of "lunch".
+    # DCAL "Foundations of GenAI for Teaching" (Dec 2): "Wed Dec 2,
+    # 9:30 am -12:30 pm (with lunch at noon), on campus."
+    assert match_event(
+        event(
+            "Foundations of GenAI for Teaching",
+            "Join us for a half-day workshop designed for instructors who "
+            "would like to have a foundation in AI but have little or no "
+            "experience using AI tools themselves. Wed Dec 2, 9:30 am "
+            "-12:30 pm (with lunch at noon), on campus.",
+        )
+    )
+    # A meal mentioned only as a break or a bring-your-own note still
+    # does not match.
+    assert not match_event(
+        event(
+            "Morning Writing Retreat",
+            "We will break for lunch at noon; please bring your own lunch or buy one nearby.",
+        )
+    )
