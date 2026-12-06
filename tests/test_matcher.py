@@ -186,3 +186,13 @@ def test_with_meal_phrasing_is_explicit_food_service() -> None:
             "We will break for lunch at noon; please bring your own lunch or buy one nearby.",
         )
     )
+
+
+def test_cocoa_in_title_matches() -> None:
+    # Regression test for the Dec 6, 2026 audit: the published feed
+    # missed this event because "cocoa" was not a FOOD_TERM, while the
+    # sibling event "Cocoa, Cookies and Connection" (Dec 16) matched
+    # on "cookies" alone. Student Life "Cocoa and Crafts!" (Dec 8,
+    # 1:00-3:30 PM, Collis 211 per the flyer; FREE) serves hot cocoa
+    # with a crafts social — the same kind of event.
+    assert match_event(event("Cocoa and Crafts!"))
