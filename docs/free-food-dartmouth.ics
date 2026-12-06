@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Motivational Interviewing 2-Day workshop
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-83177@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -75,7 +75,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
   food-service wording\; food keyword near service context\n\nFood availabi
  lity is inferred from the source listing\; verify details before attending
  .
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:Berry Library\, LINK classroom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Course Design Co-Work Café 2
 DTSTART;TZID=America/New_York:20261208T100000
 DTEND;TZID=America/New_York:20261208T120000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-83141@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -108,7 +108,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  rce: Dartmouth\n\nWhy this was included: food keyword near service context
  \n\nFood availability is inferred from the source listing\; verify details
   before attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:DCAL (Baker 102)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -116,10 +116,31 @@ URL:https://home.dartmouth.edu/events/event?event=83141
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cocoa and Crafts!
+DTSTART;TZID=America/New_York:20261208T130000
+DTEND;TZID=America/New_York:20261208T153000
+DTSTAMP:20261206T231511Z
+UID:dartmouth-groups-1634039@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
+ /rsvp_boot?id=1634039\n\nDescription:\nCocoa and Crafts\nFlyer for Cocoa a
+ nd Crafts!\n\nSponsor / organizer: Student Life\n\nSource: Dartmouth Group
+ s\n\nWhy this was included: food or meal keyword in title\n\nFood availabi
+ lity is inferred from the source listing\; verify details before attending
+ .
+LAST-MODIFIED:20261206T231511Z
+LOCATION:Private Location (sign in to display)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634039
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Book Swap & Shop
 DTSTART;TZID=America/New_York:20261210T170000
 DTEND;TZID=America/New_York:20261210T190000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-groups-1634037@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -129,7 +150,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  uralism and Leadership\n\nSource: Dartmouth Groups\n\nWhy this was include
  d: Free Food category\n\nFood availability is inferred from the source lis
  ting\; verify details before attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -140,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:Craft Circle & Soup Night
 DTSTART;TZID=America/New_York:20261210T173000
 DTEND;TZID=America/New_York:20261210T190000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:gsc-craft-circle-soup-night@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -151,7 +172,7 @@ DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
  .\n\nSource: Dartmouth GSC\n\nWhy this was included: food keyword near ser
  vice context\n\nFood availability is inferred from the source listing\; ve
  rify details before attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://gsc.dartmouth.edu/events-list/craft-circle-soup-night
@@ -161,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:Motivational Interviewing 2-Day workshop
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-83178@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -193,7 +214,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
   food-service wording\; food keyword near service context\n\nFood availabi
  lity is inferred from the source listing\; verify details before attending
  .
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:Berry Library\, LINK classroom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -204,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:Course Design Co-Work Café 3
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-83142@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -226,7 +247,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  \nSource: Dartmouth\n\nWhy this was included: food keyword near service co
  ntext\n\nFood availability is inferred from the source listing\; verify de
  tails before attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:DCAL (Baker 102)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -237,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:DartmouthNEXT x GSC: Pottery & Pizza Night!
 DTSTART;TZID=America/New_York:20261214T173000
 DTEND;TZID=America/New_York:20261214T193000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:gsc-dartmouthnext-x-gsc-pottery-pizza-night@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -253,7 +274,7 @@ DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
  outh GSC\n\nWhy this was included: food or meal keyword in title\n\nFood a
  vailability is inferred from the source listing\; verify details before at
  tending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://gsc.dartmouth.edu/events-list/dartmouthnext-x-gsc-pottery-pizz
@@ -264,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:'78s and '28s Winterim Molly's Dinner
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T200000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-groups-1634043@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -275,7 +296,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  this was included: Free Food category\; food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -286,7 +307,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoa\, Cookies and Connection
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T140000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-groups-1633720@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -297,7 +318,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: food or m
  eal keyword in title\n\nFood availability is inferred from the source list
  ing\; verify details before attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -308,7 +329,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Community Mindful Meal
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T183000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:dartmouth-83289@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -330,7 +351,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  cluded: Free Food category\; explicit food-service wording\; food or meal 
  keyword in title\n\nFood availability is inferred from the source listing\
  ; verify details before attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 LOCATION:Collis 303
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -341,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261206T190625Z
+DTSTAMP:20261206T231511Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -353,7 +374,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261206T190625Z
+LAST-MODIFIED:20261206T231511Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
