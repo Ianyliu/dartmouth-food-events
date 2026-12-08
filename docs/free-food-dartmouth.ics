@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Motivational Interviewing 2-Day workshop
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-83177@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -75,7 +75,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
   food-service wording\; food keyword near service context\n\nFood availabi
  lity is inferred from the source listing\; verify details before attending
  .
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Berry Library\, LINK classroom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Course Design Co-Work Café 2
 DTSTART;TZID=America/New_York:20261208T100000
 DTEND;TZID=America/New_York:20261208T120000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-83141@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -108,7 +108,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  rce: Dartmouth\n\nWhy this was included: food keyword near service context
  \n\nFood availability is inferred from the source listing\; verify details
   before attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:DCAL (Baker 102)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -119,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoa and Crafts!
 DTSTART;TZID=America/New_York:20261208T130000
 DTEND;TZID=America/New_York:20261208T153000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-groups-1634039@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -129,7 +129,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  s\n\nWhy this was included: food or meal keyword in title\n\nFood availabi
  lity is inferred from the source listing\; verify details before attending
  .
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -137,10 +137,48 @@ URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634039
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Guarini Occom Pond Walk
+DTSTART;TZID=America/New_York:20261209T120000
+DTEND;TZID=America/New_York:20261209T130000
+DTSTAMP:20261208T002335Z
+UID:guarini-56463@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
+ nts/2026/12/09/guarini-occom-pond-walk/\nhttps://apply.gs.dartmouth.edu/re
+ gister/?id=469352a5-1dcb-40eb-83c6-7b3aecd926dd\nhttps://guarinigrad.dartm
+ outh.edu\n\nDescription:\nJoin the Associate Dean of Guarini Graduate Stud
+ ent Affairs for a reflective walk around Occom Pond\, followed by a coffee
+  or tea break at Ramekin. This event offers a chance to connect with fello
+ w graduate students\, postdocs and faculty in a relaxed\, natural setting\
+ , promoting well-being and community spirit. You can receive a $6 coupon f
+ or Ramekin and a Dartmouth Outing Guide Book (limited to one each).\nMeet 
+ in front of the Guarini School\, Anonymous Hall – across from Ramekin Ca
+ fe.\nGuariniGrad Dialogues\nare a series of events designed to bring gradu
+ ate students\, postdocs\, and faculty together in informal settings to fos
+ ter empathy\, understanding\, and a deeper sense of community. By creating
+  spaces where differing views\, perspectives\, and circumstances can be sh
+ ared and appreciated\, these dialogues aim to strengthen connections withi
+ n the Dartmouth community and foster a sense of belonging.\n*Guarini gradu
+ ate students include all PhD\, MA\, MALS\, MET\, and MFA students\; and MS
+  students in Engineering\, Computer Science\, and Earth Sciences.\n\nSpons
+ or / organizer: GuariniGRAD\n\nAudience: Guarini graduate students and pos
+ tdocs\n\nSource: Guarini\n\nWhy this was included: food keyword near servi
+ ce context in summary\n\nFood availability is inferred from the source lis
+ ting\; verify details before attending.
+LAST-MODIFIED:20261208T002335Z
+LOCATION:Anonymous Hall
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://guarinigrad.dartmouth.edu/events/2026/12/09/guarini-occom-pond
+ -walk/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Book Swap & Shop
 DTSTART;TZID=America/New_York:20261210T170000
 DTEND;TZID=America/New_York:20261210T190000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-groups-1634037@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -150,7 +188,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  uralism and Leadership\n\nSource: Dartmouth Groups\n\nWhy this was include
  d: Free Food category\n\nFood availability is inferred from the source lis
  ting\; verify details before attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -161,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Craft Circle & Soup Night
 DTSTART;TZID=America/New_York:20261210T173000
 DTEND;TZID=America/New_York:20261210T190000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:gsc-craft-circle-soup-night@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -172,17 +210,37 @@ DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
  .\n\nSource: Dartmouth GSC\n\nWhy this was included: food keyword near ser
  vice context\n\nFood availability is inferred from the source listing\; ve
  rify details before attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://gsc.dartmouth.edu/events-list/craft-circle-soup-night
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hot Cocoa & Gingerbread Houses
+DTSTART;TZID=America/New_York:20261210T173000
+DTEND;TZID=America/New_York:20261210T190000
+DTSTAMP:20261208T002335Z
+UID:gsc-hot-cocoa-gingerbread-houses@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
+ /hot-cocoa-gingerbread-houses\n\nDescription:\nEnjoy Hot Chocolate and top
+ pings and decorate some gingerbread houses to spread the holiday cheer.\n\
+ nSource: Dartmouth GSC\n\nWhy this was included: food or meal keyword in t
+ itle\n\nFood availability is inferred from the source listing\; verify det
+ ails before attending.
+LAST-MODIFIED:20261208T002335Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://gsc.dartmouth.edu/events-list/hot-cocoa-gingerbread-houses
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Motivational Interviewing 2-Day workshop
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-83178@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -214,7 +272,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
   food-service wording\; food keyword near service context\n\nFood availabi
  lity is inferred from the source listing\; verify details before attending
  .
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Berry Library\, LINK classroom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -222,10 +280,40 @@ URL:https://home.dartmouth.edu/events/event?event=83178
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Guarini First-Generation Lunch
+DTSTART;TZID=America/New_York:20261211T120000
+DTEND;TZID=America/New_York:20261211T130000
+DTSTAMP:20261208T002335Z
+UID:guarini-56464@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
+ nts/2026/12/11/guarini-first-generation-lunch/\nhttps://apply.gs.dartmouth
+ .edu/register/?id=a6c32cff-c46c-4a34-aa8f-a7514ddbfe7f\nhttps://guarinigra
+ d.dartmouth.edu\n\nDescription:\nFirst-Generation Lunch | GuariniGRAD\nAre
+  you a first-generation graduate student or postdoc? Join Associate Dean o
+ f Graduate Student Affairs\, Kerry Landers for an opportunity to connect w
+ ith other first-gen peers\, share experiences\, and build community. Lunch
+  provided.\n*Guarini graduate students include all PhD\, MA\, MALS\, MET\,
+  and MFA students\; and MS students in Engineering\, Computer Science\, an
+ d Earth and Planetary Sciences.\n\nSponsor / organizer: GuariniGRAD\n\nAud
+ ience: Guarini graduate students and postdocs\n\nSource: Guarini\n\nWhy th
+ is was included: explicit food-service wording\; food or meal keyword in t
+ itle\n\nFood availability is inferred from the source listing\; verify det
+ ails before attending.
+LAST-MODIFIED:20261208T002335Z
+LOCATION:Anonymous Hall\, Guarini Conference Room 113
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://guarinigrad.dartmouth.edu/events/2026/12/11/guarini-first-gene
+ ration-lunch/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Course Design Co-Work Café 3
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-83142@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -247,7 +335,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  \nSource: Dartmouth\n\nWhy this was included: food keyword near service co
  ntext\n\nFood availability is inferred from the source listing\; verify de
  tails before attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:DCAL (Baker 102)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -258,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:DartmouthNEXT x GSC: Pottery & Pizza Night!
 DTSTART;TZID=America/New_York:20261214T173000
 DTEND;TZID=America/New_York:20261214T193000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:gsc-dartmouthnext-x-gsc-pottery-pizza-night@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -274,7 +362,7 @@ DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
  outh GSC\n\nWhy this was included: food or meal keyword in title\n\nFood a
  vailability is inferred from the source listing\; verify details before at
  tending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://gsc.dartmouth.edu/events-list/dartmouthnext-x-gsc-pottery-pizz
@@ -285,18 +373,17 @@ BEGIN:VEVENT
 SUMMARY:'78s and '28s Winterim Molly's Dinner
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T200000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-groups-1634043@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
 DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
- /rsvp_boot?id=1634043\n\nDescription:\nBanner for ’78s and ’28s Winter
- im Molly’s Dinner\nFlyer for ’78s and ’28s Winterim Molly’s Dinner
- \n\nSponsor / organizer: Class of 2028\n\nSource: Dartmouth Groups\n\nWhy 
- this was included: Free Food category\; food or meal keyword in title\n\nF
- ood availability is inferred from the source listing\; verify details befo
- re attending.
-LAST-MODIFIED:20261206T231511Z
+ /rsvp_boot?id=1634043\n\nDescription:\nwinterim dinner\nFlyer for ’78s a
+ nd ’28s Winterim Molly’s Dinner\n\nSponsor / organizer: Class of 2028\
+ n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food category\;
+  food or meal keyword in title\n\nFood availability is inferred from the s
+ ource listing\; verify details before attending.
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -307,7 +394,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoa\, Cookies and Connection
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T140000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-groups-1633720@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -318,7 +405,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: food or m
  eal keyword in title\n\nFood availability is inferred from the source list
  ing\; verify details before attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -326,10 +413,36 @@ URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1633720
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Guarini Beading
+DTSTART;TZID=America/New_York:20261216T120000
+DTEND;TZID=America/New_York:20261216T130000
+DTSTAMP:20261208T002335Z
+UID:guarini-56465@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
+ nts/2026/12/16/guarini-beading/\nhttps://apply.gs.dartmouth.edu/register/?
+ id=053b4459-5333-4d3b-b9a9-08e174801414\nhttps://guarinigrad.dartmouth.edu
+ \n\nDescription:\nGuarini grad students and postdocs are welcome to come m
+ ake a bracelet\, necklace\, or something unique with beads and casually ta
+ lk with Associate Dean of Graduate Student Affairs\, Kerry Landers over lu
+ nch (lunch provided). Beads and string will be provided.\n\nSponsor / orga
+ nizer: GuariniGRAD\n\nAudience: Graduate students\, postdocs\n\nSource: Gu
+ arini\n\nWhy this was included: explicit food-service wording\; food keywo
+ rd near service context\n\nFood availability is inferred from the source l
+ isting\; verify details before attending.
+LAST-MODIFIED:20261208T002335Z
+LOCATION:Anonymous Hall\, Room 113
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://guarinigrad.dartmouth.edu/events/2026/12/16/guarini-beading/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Winterim Community Mindful Meal
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T183000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:dartmouth-83289@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -351,7 +464,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  cluded: Free Food category\; explicit food-service wording\; food or meal 
  keyword in title\n\nFood availability is inferred from the source listing\
  ; verify details before attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 LOCATION:Collis 303
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -362,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261206T231511Z
+DTSTAMP:20261208T002335Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -374,7 +487,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261206T231511Z
+LAST-MODIFIED:20261208T002335Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
