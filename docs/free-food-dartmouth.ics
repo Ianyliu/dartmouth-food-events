@@ -40,83 +40,10 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Motivational Interviewing 2-Day workshop
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-DTSTAMP:20261212T040102Z
-UID:dartmouth-83178@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
- nt?event=83178\nhttps://forms.gle/MUtMqUie1dGKRXzH8\nhttps://dialogues.dar
- tmouth.edu/\nhttp://dartgo.org/swc\nhttps://mentalhealth.dartmouth.edu/str
- ategic-plan/commitment-care\n\nDescription:\nWinterim 2026 Motivational In
- terviewing Training—Register by December 1 here:\nhttps://forms.gle/MUtM
- qUie1dGKRXzH8\nDartmouth Dialogues\n: Motivational Interviewing Two-Day Wo
- rkshop\nTuesday\, December 8 and Friday\, December 11*\n9 a.m.–4:30 p.m.
-  (morning refreshments available at 8:30 a.m.)\nLocation: Berry 180A\; the
-  LINK classroom. First Floor Berry Library.\nThe\nStudent Wellness Center\
- n\, with support from Dartmouth Dialogues\, offers this intensive\, intera
- ctive (and fun!) two-day workshop aimed at building basic proficiency in M
- otivational Interviewing (MI). MI is a collaborative communication style f
- or supporting individuals through growth and change.\nMI trainings are nam
- ed in Dartmouth's\nCommitment to Care strategic plan\nas “effective skil
- l-building trainings that support high-quality mentoring\, advising\, and 
- teaching.”\nThis evidence-based approach has broad application for worki
- ng with students (and others) and can be an instrumental tool for advisors
- \, coaches\, facilitators\, and educators.\nThe training is free and open 
- to the entire Dartmouth community. Morning refreshments\, snacks\, and lun
- ch will be provided.\nFacilitated by Caitlin Barthelmes\, member of the MI
-  Network of Trainers and LB White of the Student Wellness Center.\n*Please
-  attend both days. We offer this training twice a year. If you can't commi
- t to the full training this time\, please plan to attend the event when it
-  is offered next summer.\n\nSponsor / organizer: Student Wellness Center\n
- \nAudience: Public\n\nSource: Dartmouth\n\nWhy this was included: explicit
-  food-service wording\; food keyword near service context\n\nFood availabi
- lity is inferred from the source listing\; verify details before attending
- .
-LAST-MODIFIED:20261212T040102Z
-LOCATION:Berry Library\, LINK classroom
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://home.dartmouth.edu/events/event?event=83178
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Guarini First-Generation Lunch
-DTSTART;TZID=America/New_York:20261211T120000
-DTEND;TZID=America/New_York:20261211T130000
-DTSTAMP:20261212T040102Z
-UID:guarini-56464@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
- nts/2026/12/11/guarini-first-generation-lunch/\nhttps://apply.gs.dartmouth
- .edu/register/?id=a6c32cff-c46c-4a34-aa8f-a7514ddbfe7f\nhttps://guarinigra
- d.dartmouth.edu\n\nDescription:\nFirst-Generation Lunch | GuariniGRAD\nAre
-  you a first-generation graduate student or postdoc? Join Associate Dean o
- f Graduate Student Affairs\, Kerry Landers for an opportunity to connect w
- ith other first-gen peers\, share experiences\, and build community. Lunch
-  provided.\n*Guarini graduate students include all PhD\, MA\, MALS\, MET\,
-  and MFA students\; and MS students in Engineering\, Computer Science\, an
- d Earth and Planetary Sciences.\n\nSponsor / organizer: GuariniGRAD\n\nAud
- ience: Guarini graduate students and postdocs\n\nSource: Guarini\n\nWhy th
- is was included: explicit food-service wording\; food or meal keyword in t
- itle\n\nFood availability is inferred from the source listing\; verify det
- ails before attending.
-LAST-MODIFIED:20261212T040102Z
-LOCATION:Anonymous Hall\, Guarini Conference Room 113
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://guarinigrad.dartmouth.edu/events/2026/12/11/guarini-first-gene
- ration-lunch/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Course Design Co-Work Café 3
 DTSTART;TZID=America/New_York:20261214T130000
 DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:dartmouth-83142@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -138,7 +65,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  \nSource: Dartmouth\n\nWhy this was included: food keyword near service co
  ntext\n\nFood availability is inferred from the source listing\; verify de
  tails before attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 LOCATION:DCAL (Baker 102)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -149,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:DartmouthNEXT x GSC: Pottery & Pizza Night!
 DTSTART;TZID=America/New_York:20261214T173000
 DTEND;TZID=America/New_York:20261214T193000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:gsc-dartmouthnext-x-gsc-pottery-pizza-night@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -165,7 +92,7 @@ DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
  outh GSC\n\nWhy this was included: food or meal keyword in title\n\nFood a
  vailability is inferred from the source listing\; verify details before at
  tending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://gsc.dartmouth.edu/events-list/dartmouthnext-x-gsc-pottery-pizz
@@ -176,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:'78s and '28s Winterim Molly's Dinner
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T200000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:dartmouth-groups-1634043@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -186,7 +113,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food category\;
   food or meal keyword in title\n\nFood availability is inferred from the s
  ource listing\; verify details before attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -197,7 +124,7 @@ BEGIN:VEVENT
 SUMMARY:Sweater Weather Game Night
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T200000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:dartmouth-groups-1634125@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -219,7 +146,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  ar service context in summary\; food keyword near service context\n\nFood 
  availability is inferred from the source listing\; verify details before a
  ttending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634125
@@ -229,7 +156,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoa\, Cookies and Connection
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T140000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:dartmouth-groups-1633720@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -240,7 +167,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: food or m
  eal keyword in title\n\nFood availability is inferred from the source list
  ing\; verify details before attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -251,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Guarini Beading
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:guarini-56465@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -266,7 +193,7 @@ DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
  arini\n\nWhy this was included: explicit food-service wording\; food keywo
  rd near service context\n\nFood availability is inferred from the source l
  isting\; verify details before attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 LOCATION:Anonymous Hall\, Room 113
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -278,7 +205,7 @@ SUMMARY:Winterim Crafts & Cookies (hosted by the 50th Class Connection for
   '30s)
 DTSTART;TZID=America/New_York:20261216T163000
 DTEND;TZID=America/New_York:20261216T190000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:dartmouth-groups-1634090@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -289,7 +216,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   of 2030\n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food c
  ategory\; food or meal keyword in title\n\nFood availability is inferred f
  rom the source listing\; verify details before attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 LOCATION:Paganucci Lounge
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -300,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Community Mindful Meal
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T183000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:dartmouth-83289@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -322,7 +249,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  cluded: Free Food category\; explicit food-service wording\; food or meal 
  keyword in title\n\nFood availability is inferred from the source listing\
  ; verify details before attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 LOCATION:Collis 303
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -333,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261212T040102Z
+DTSTAMP:20261213T023702Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -345,7 +272,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261212T040102Z
+LAST-MODIFIED:20261213T023702Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
