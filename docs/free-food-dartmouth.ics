@@ -40,91 +40,10 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Course Design Co-Work Café 3
-DTSTART;TZID=America/New_York:20261214T130000
-DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261214T022238Z
-UID:dartmouth-83142@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
- nt?event=83142\nhttps://airtable.com/appKrGzSjUnG5V1d3/shrRodwyFZ7HKDwFf?d
- etail=eyJwYWdlSWQiOiJwYWdKUzc1cEVsUERhTk9rbSIsInJvd0lkIjoicmVjNHhoU3phcU9F
- QzdKamMiLCJzaG93Q29tbWVudHMiOmZhbHNlLCJxdWVyeU9yaWdpbkhpbnQiOnsidHlwZSI6In
- BhZ2VFbGVtZW50IiwiZWxlbWVudElkIjoicGVsMWlrdmhmMW5CNTdCWmUiLCJxdWVyeUNvbnRh
- aW5lcklkIjoicGVseVdSY0tCN1ZReVo1elQifX0\n\nDescription:\nFind camaraderie 
- and accountability among colleagues preparing winter courses and syllabi b
- y joining us in DCAL (with the good snacks\, natural light\, and espresso 
- machine) for an afternoon course design co-work café! Teaching and learni
- ng staff will be on hand for questions and support as needed. Drop in for 
- a sprint or spend the afternoon getting your course prepped for winter bef
- ore a well-earned holiday break.\nLet us know you're planning on it by reg
- istering here\n\, and we'll remind you!\n\nSponsor / organizer: Dartmouth 
- Center for the Advancement of Learning (DCAL)\, Learning Design and Innova
- tion\n\nAudience: Faculty\, Postdoc\, Public\, Staff\, Students-Graduate\n
- \nSource: Dartmouth\n\nWhy this was included: food keyword near service co
- ntext\n\nFood availability is inferred from the source listing\; verify de
- tails before attending.
-LAST-MODIFIED:20261214T022238Z
-LOCATION:DCAL (Baker 102)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://home.dartmouth.edu/events/event?event=83142
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DartmouthNEXT x GSC: Pottery & Pizza Night!
-DTSTART;TZID=America/New_York:20261214T173000
-DTEND;TZID=America/New_York:20261214T193000
-DTSTAMP:20261214T022238Z
-UID:gsc-dartmouthnext-x-gsc-pottery-pizza-night@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://gsc.dartmouth.edu/events-list
- /dartmouthnext-x-gsc-pottery-pizza-night\n\nDescription:\nISEO is collabor
- ating with DartmouthNEXT and GSC to offer a night of Tip Top Pottery Paint
- ing and Pizza this Winterim! Dartmouth NEXT is a STEM initiative that supp
- orts students at Dartmouth and beyond. If you are at all interested in lea
- rning more about the STEM path at Dartmouth\, or if you are just excited f
- or some pottery painting and pizza\, we encourage you to join us!\nTip Top
-  Pottery is a paint-your-own pottery workshop in downtown White River Junc
- tion. The event will be held on campus. RSVP is REQUIRED.\n\nSource: Dartm
- outh GSC\n\nWhy this was included: food or meal keyword in title\n\nFood a
- vailability is inferred from the source listing\; verify details before at
- tending.
-LAST-MODIFIED:20261214T022238Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://gsc.dartmouth.edu/events-list/dartmouthnext-x-gsc-pottery-pizz
- a-night
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:'78s and '28s Winterim Molly's Dinner
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T200000
-DTSTAMP:20261214T022238Z
-UID:dartmouth-groups-1634043@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
- /rsvp_boot?id=1634043\n\nDescription:\nwinterim dinner\nFlyer for ’78s a
- nd ’28s Winterim Molly’s Dinner\n\nSponsor / organizer: Class of 2028\
- n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food category\;
-  food or meal keyword in title\n\nFood availability is inferred from the s
- ource listing\; verify details before attending.
-LAST-MODIFIED:20261214T022238Z
-LOCATION:Private Location (sign in to display)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634043
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sweater Weather Game Night
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T200000
-DTSTAMP:20261214T022238Z
+DTSTAMP:20261215T082217Z
 UID:dartmouth-groups-1634125@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -146,7 +65,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  ar service context in summary\; food keyword near service context\n\nFood 
  availability is inferred from the source listing\; verify details before a
  ttending.
-LAST-MODIFIED:20261214T022238Z
+LAST-MODIFIED:20261215T082217Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634125
@@ -156,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoa\, Cookies and Connection
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T140000
-DTSTAMP:20261214T022238Z
+DTSTAMP:20261215T082217Z
 UID:dartmouth-groups-1633720@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -167,7 +86,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: food or m
  eal keyword in title\n\nFood availability is inferred from the source list
  ing\; verify details before attending.
-LAST-MODIFIED:20261214T022238Z
+LAST-MODIFIED:20261215T082217Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -178,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Guarini Beading
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261214T022238Z
+DTSTAMP:20261215T082217Z
 UID:guarini-56465@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -193,7 +112,7 @@ DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
  arini\n\nWhy this was included: explicit food-service wording\; food keywo
  rd near service context\n\nFood availability is inferred from the source l
  isting\; verify details before attending.
-LAST-MODIFIED:20261214T022238Z
+LAST-MODIFIED:20261215T082217Z
 LOCATION:Anonymous Hall\, Room 113
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -205,7 +124,7 @@ SUMMARY:Winterim Crafts & Cookies (hosted by the 50th Class Connection for
   '30s)
 DTSTART;TZID=America/New_York:20261216T163000
 DTEND;TZID=America/New_York:20261216T190000
-DTSTAMP:20261214T022238Z
+DTSTAMP:20261215T082217Z
 UID:dartmouth-groups-1634090@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -216,7 +135,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   of 2030\n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food c
  ategory\; food or meal keyword in title\n\nFood availability is inferred f
  rom the source listing\; verify details before attending.
-LAST-MODIFIED:20261214T022238Z
+LAST-MODIFIED:20261215T082217Z
 LOCATION:Paganucci Lounge
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -227,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Community Mindful Meal
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T183000
-DTSTAMP:20261214T022238Z
+DTSTAMP:20261215T082217Z
 UID:dartmouth-83289@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -249,7 +168,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  cluded: Free Food category\; explicit food-service wording\; food or meal 
  keyword in title\n\nFood availability is inferred from the source listing\
  ; verify details before attending.
-LAST-MODIFIED:20261214T022238Z
+LAST-MODIFIED:20261215T082217Z
 LOCATION:Collis 303
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -260,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261214T022238Z
+DTSTAMP:20261215T082217Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -272,11 +191,34 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261214T022238Z
+LAST-MODIFIED:20261215T082217Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
  cuuQ/viwtqiEAmafxgvDfF/rec76ABGYnxhkcJFA?date=2026-12-21
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Team Dinner
+DTSTART;TZID=America/New_York:20270104T171500
+DTEND;TZID=America/New_York:20270104T181500
+DTSTAMP:20261215T082217Z
+UID:school-house-airtable-recai0C9feUvTT4gT-2027-01-04T17-15-00-05-00@free
+ -food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
+ 6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWWcuuQ/viwtqiEAmafxgvDfF/recai0C9feUvTT4gT?
+ date=2027-01-04\nhttps://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/
+ tblWCjX1JWEWWcuuQ\n\nSponsor / organizer: School House\n\nSource: School H
+ ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
+ ood availability is inferred from the source listing\; verify details befo
+ re attending.
+LAST-MODIFIED:20261215T082217Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
+ cuuQ/viwtqiEAmafxgvDfF/recai0C9feUvTT4gT?date=2027-01-04
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 END:VCALENDAR
