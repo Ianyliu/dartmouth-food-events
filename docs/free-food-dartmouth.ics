@@ -40,81 +40,10 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Cocoa\, Cookies and Connection
-DTSTART;TZID=America/New_York:20261216T120000
-DTEND;TZID=America/New_York:20261216T140000
-DTSTAMP:20261216T201156Z
-UID:dartmouth-groups-1633720@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
- /rsvp_boot?id=1633720\n\nDescription:\nCocoa\, Cookies and connection at t
- he SWC\nCocoa\, Cookies and connection at the SWC with mug image and candy
-  cane\, gingerbread man\n\nSponsor / organizer: Student Wellness Center at
-  Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: food or m
- eal keyword in title\n\nFood availability is inferred from the source list
- ing\; verify details before attending.
-LAST-MODIFIED:20261216T201156Z
-LOCATION:Private Location (sign in to display)
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1633720
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Guarini Beading
-DTSTART;TZID=America/New_York:20261216T120000
-DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261216T201156Z
-UID:guarini-56465@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
- nts/2026/12/16/guarini-beading/\nhttps://apply.gs.dartmouth.edu/register/?
- id=053b4459-5333-4d3b-b9a9-08e174801414\nhttps://guarinigrad.dartmouth.edu
- \n\nDescription:\nGuarini grad students and postdocs are welcome to come m
- ake a bracelet\, necklace\, or something unique with beads and casually ta
- lk with Associate Dean of Graduate Student Affairs\, Kerry Landers over lu
- nch (lunch provided). Beads and string will be provided.\n\nSponsor / orga
- nizer: GuariniGRAD\n\nAudience: Graduate students\, postdocs\n\nSource: Gu
- arini\n\nWhy this was included: explicit food-service wording\; food keywo
- rd near service context\n\nFood availability is inferred from the source l
- isting\; verify details before attending.
-LAST-MODIFIED:20261216T201156Z
-LOCATION:Anonymous Hall\, Room 113
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://guarinigrad.dartmouth.edu/events/2026/12/16/guarini-beading/
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winterim Crafts & Cookies (hosted by the 50th Class Connection for
-  '30s)
-DTSTART;TZID=America/New_York:20261216T163000
-DTEND;TZID=America/New_York:20261216T190000
-DTSTAMP:20261216T201156Z
-UID:dartmouth-groups-1634090@free-food-dartmouth
-SEQUENCE:0
-CLASS:PUBLIC
-DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
- /rsvp_boot?id=1634090\n\nDescription:\nJoin 30s and 80s for Crafts and Coo
- kies with some sugar cookies\nFlyer for Winterim Crafts and Cookies ( host
- ed by the 50th Class Connection for ’30s )\n\nSponsor / organizer: Class
-  of 2030\n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food c
- ategory\; food or meal keyword in title\n\nFood availability is inferred f
- rom the source listing\; verify details before attending.
-LAST-MODIFIED:20261216T201156Z
-LOCATION:Paganucci Lounge
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634090
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Winterim Community Mindful Meal
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T183000
-DTSTAMP:20261216T201156Z
+DTSTAMP:20261217T170838Z
 UID:dartmouth-83289@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -136,7 +65,7 @@ DESCRIPTION:Original event page(s):\nhttps://home.dartmouth.edu/events/eve
  cluded: Free Food category\; explicit food-service wording\; food or meal 
  keyword in title\n\nFood availability is inferred from the source listing\
  ; verify details before attending.
-LAST-MODIFIED:20261216T201156Z
+LAST-MODIFIED:20261217T170838Z
 LOCATION:Collis 303
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -147,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261216T201156Z
+DTSTAMP:20261217T170838Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -159,7 +88,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261216T201156Z
+LAST-MODIFIED:20261217T170838Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -170,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:Team Dinner
 DTSTART;TZID=America/New_York:20270104T171500
 DTEND;TZID=America/New_York:20270104T181500
-DTSTAMP:20261216T201156Z
+DTSTAMP:20261217T170838Z
 UID:school-house-airtable-recai0C9feUvTT4gT-2027-01-04T17-15-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -182,7 +111,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261216T201156Z
+LAST-MODIFIED:20261217T170838Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
