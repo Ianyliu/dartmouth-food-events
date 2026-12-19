@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261218T163859Z
+DTSTAMP:20261219T154417Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -55,7 +55,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261218T163859Z
+LAST-MODIFIED:20261219T154417Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Team Dinner
 DTSTART;TZID=America/New_York:20270104T171500
 DTEND;TZID=America/New_York:20270104T181500
-DTSTAMP:20261218T163859Z
+DTSTAMP:20261219T154417Z
 UID:school-house-airtable-recai0C9feUvTT4gT-2027-01-04T17-15-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -78,7 +78,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261218T163859Z
+LAST-MODIFIED:20261219T154417Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -89,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Gender-Inclusive Council Winter Information Session
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T180000
-DTSTAMP:20261218T163859Z
+DTSTAMP:20261219T154417Z
 UID:dartmouth-groups-1633973@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -109,7 +109,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   food-service wording\; food keyword near service context in summary\n\nFo
  od availability is inferred from the source listing\; verify details befor
  e attending.
-LAST-MODIFIED:20261218T163859Z
+LAST-MODIFIED:20261219T154417Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -120,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:Community Dinner
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
-DTSTAMP:20261218T163859Z
+DTSTAMP:20261219T154417Z
 UID:school-house-airtable-recTYe0hjqAYJSWlF-2027-01-07T17-30-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -132,7 +132,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261218T163859Z
+LAST-MODIFIED:20261219T154417Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -143,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Camp Kesem General Body Dinner
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-DTSTAMP:20261218T163859Z
+DTSTAMP:20261219T154417Z
 UID:dartmouth-groups-1634067@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -153,11 +153,58 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  amp Kesem Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: 
  food or meal keyword in title\n\nFood availability is inferred from the so
  urce listing\; verify details before attending.
-LAST-MODIFIED:20261218T163859Z
+LAST-MODIFIED:20261219T154417Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634067
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Interviewing with Practice
+DTSTART;TZID=America/New_York:20270108T120000
+DTEND;TZID=America/New_York:20270108T140000
+DTSTAMP:20261219T154417Z
+UID:guarini-56798@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
+ nts/2027/01/08/interviewing-with-practice/\nhttps://apply.gs.dartmouth.edu
+ /register/?id=c2e61e15-b1fa-4a38-b49d-0022d59ffc1b\nhttps://guarinigrad.da
+ rtmouth.edu\n\nDescription:\nAre your interviewing skills rusty? Would you
+  like support refining the process and practicing with a supportive group 
+ of peers? Join Guarini and the MET Program for this impactful workshop.\nL
+ ocation:\nIR155\nLUNCH PROVIDED\n\nSponsor / organizer: GuariniGRAD\n\nAud
+ ience: Graduate students\, postdocs\, faculty and staff.\n\nSource: Guarin
+ i\n\nWhy this was included: explicit food-service wording\; food keyword n
+ ear service context\n\nFood availability is inferred from the source listi
+ ng\; verify details before attending.
+LAST-MODIFIED:20261219T154417Z
+LOCATION:IR 155 - The Irving Institute for Energy & Society
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://guarinigrad.dartmouth.edu/events/2027/01/08/interviewing-with-
+ practice/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vine
+DTSTART;TZID=America/New_York:20270108T173000
+DTEND;TZID=America/New_York:20270108T190000
+DTSTAMP:20261219T154417Z
+UID:dartmouth-groups-1632069@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
+ /rsvp_boot?id=1632069\n\nDescription:\nStudents mingle at Vine\nPoster for
+  Vine\n\nSponsor / organizer: Christian Union Vox\n\nSource: Dartmouth Gro
+ ups\n\nWhy this was included: Free Food category\n\nFood availability is i
+ nferred from the source listing\; verify details before attending.
+LAST-MODIFIED:20261219T154417Z
+LOCATION:Christian Union Vox
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1632069
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 END:VCALENDAR
