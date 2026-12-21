@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Winterim Warm-Up: Treat Making\, games\, movie and Dinner!
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T190000
-DTSTAMP:20261220T155917Z
+DTSTAMP:20261221T200656Z
 UID:school-house-airtable-rec76ABGYnxhkcJFA-2026-12-21T18-00-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -55,7 +55,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261220T155917Z
+LAST-MODIFIED:20261221T200656Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -63,10 +63,10 @@ URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Team Dinner
+SUMMARY:Winter Term '27 Training Team Dinner
 DTSTART;TZID=America/New_York:20270104T171500
-DTEND;TZID=America/New_York:20270104T181500
-DTSTAMP:20261220T155917Z
+DTEND;TZID=America/New_York:20270104T183000
+DTSTAMP:20261221T200656Z
 UID:school-house-airtable-recai0C9feUvTT4gT-2027-01-04T17-15-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -74,11 +74,15 @@ CLASS:PUBLIC
 DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWWcuuQ/viwtqiEAmafxgvDfF/recai0C9feUvTT4gT?
  date=2027-01-04\nhttps://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/
- tblWCjX1JWEWWcuuQ\n\nSponsor / organizer: School House\n\nSource: School H
- ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
- ood availability is inferred from the source listing\; verify details befo
- re attending.
-LAST-MODIFIED:20261220T155917Z
+ tblWCjX1JWEWWcuuQ\n\nDescription:\nWinter Term '27 Training Team Dinner<ul
+ ><li><ul><li dir="ltr"><p dir="ltr"><span>Date: Monday\, Jan 4 </span></p
+ ></li><li dir="ltr"><p dir="ltr"><span>Time: 5:15 - 6:30 PM </span></p></
+ li></ul></li></ul>\n\nSponsor / organizer: School House / East Wheelock Ho
+ use\n\nSource: School House Airtable\, East Wheelock House\n\nWhy this was
+  included: food or meal keyword in title\n\nFood availability is inferred 
+ from the source listing\; verify details before attending.
+LAST-MODIFIED:20261221T200656Z
+LOCATION:13 E Wheelock St\, Hanover\, NH 03755\, USA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -86,10 +90,37 @@ URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Donuts with the Dean
+DTSTART;TZID=America/New_York:20270106T130000
+DTEND;TZID=America/New_York:20270106T140000
+DTSTAMP:20261221T200656Z
+UID:guarini-57386@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
+ nts/2027/01/06/donuts-with-the-dean-4/\nhttps://apply.gs.dartmouth.edu/reg
+ ister/?id=036b8488-cf9c-4285-9ec6-a12a2d57f2e0\nhttps://guarinigrad.dartmo
+ uth.edu\n\nDescription:\nEnjoy some donuts and coffee with the dean of Gua
+ rini\, Carrie Colla.\n*Guarini graduate students include all PhD\, MA\, MA
+ LS\, MET\, and MFA students\; and MS students in Engineering\, Computer Sc
+ ience\, and Earth and Planetary Sciences.\n\nSponsor / organizer: GuariniG
+ RAD\n\nAudience: Guarini graduate students and postdocs\, Guarini communit
+ y members\n\nSource: Guarini\n\nWhy this was included: food or meal keywor
+ d in title\n\nFood availability is inferred from the source listing\; veri
+ fy details before attending.
+LAST-MODIFIED:20261221T200656Z
+LOCATION:Anonymous Hall\, Guarini Commons
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://guarinigrad.dartmouth.edu/events/2027/01/06/donuts-with-the-de
+ an-4/
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gender-Inclusive Council Winter Information Session
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T180000
-DTSTAMP:20261220T155917Z
+DTSTAMP:20261221T200656Z
 UID:dartmouth-groups-1633973@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -109,7 +140,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   food-service wording\; food keyword near service context in summary\n\nFo
  od availability is inferred from the source listing\; verify details befor
  e attending.
-LAST-MODIFIED:20261220T155917Z
+LAST-MODIFIED:20261221T200656Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -120,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:Community Dinner
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
-DTSTAMP:20261220T155917Z
+DTSTAMP:20261221T200656Z
 UID:school-house-airtable-recTYe0hjqAYJSWlF-2027-01-07T17-30-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -132,7 +163,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261220T155917Z
+LAST-MODIFIED:20261221T200656Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -143,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Camp Kesem General Body Dinner
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-DTSTAMP:20261220T155917Z
+DTSTAMP:20261221T200656Z
 UID:dartmouth-groups-1634067@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -153,7 +184,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  amp Kesem Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: 
  food or meal keyword in title\n\nFood availability is inferred from the so
  urce listing\; verify details before attending.
-LAST-MODIFIED:20261220T155917Z
+LAST-MODIFIED:20261221T200656Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -164,7 +195,7 @@ BEGIN:VEVENT
 SUMMARY:Interviewing with Practice
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T140000
-DTSTAMP:20261220T155917Z
+DTSTAMP:20261221T200656Z
 UID:guarini-56798@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -179,7 +210,7 @@ DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
  i\n\nWhy this was included: explicit food-service wording\; food keyword n
  ear service context\n\nFood availability is inferred from the source listi
  ng\; verify details before attending.
-LAST-MODIFIED:20261220T155917Z
+LAST-MODIFIED:20261221T200656Z
 LOCATION:IR 155 - The Irving Institute for Energy & Society
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -191,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:Vine
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T190000
-DTSTAMP:20261220T155917Z
+DTSTAMP:20261221T200656Z
 UID:dartmouth-groups-1632069@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -200,7 +231,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Vine\n\nSponsor / organizer: Christian Union Vox\n\nSource: Dartmouth Gro
  ups\n\nWhy this was included: Free Food category\n\nFood availability is i
  nferred from the source listing\; verify details before attending.
-LAST-MODIFIED:20261220T155917Z
+LAST-MODIFIED:20261221T200656Z
 LOCATION:Christian Union Vox
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
