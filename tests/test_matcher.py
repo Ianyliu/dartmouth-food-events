@@ -248,3 +248,4 @@ def test_negated_meal_keeps_other_food_in_title() -> None:
     for title in ("Pizza Night", "Cocoa and Crafts", "Community Dinner"):
         assert match_event(event(title, "No lunch provided.")), title
     assert not match_event(event("Lunch Break", "No lunch provided."))
+    assert not match_event(event("Brunch Break", "No food will be provided."))
