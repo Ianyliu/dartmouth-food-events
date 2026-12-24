@@ -232,3 +232,19 @@ def test_separate_offer_survives_negation() -> None:
 def test_free_food_category_preserves_only_genuine_reasons() -> None:
     record = event("Lecture", "No food will be provided.", categories=("Free Food",))
     assert match_event(record) == ("Free Food category",)
+
+
+def test_negated_service_keeps_offers_found_by_keyword() -> None:
+    for wording in (
+        "No lunch is provided, but there will be free pizza.",
+        "No food will be served, but there will be pizza.",
+        "No food served. Coffee and cookies available in the lobby.",
+        "No lunch will be provided. Pizza will be served.",
+    ):
+        assert match_event(event("Community Gathering", wording)), wording
+
+
+def test_negated_meal_keeps_other_food_in_title() -> None:
+    for title in ("Pizza Night", "Cocoa and Crafts", "Community Dinner"):
+        assert match_event(event(title, "No lunch provided.")), title
+    assert not match_event(event("Lunch Break", "No lunch provided."))
