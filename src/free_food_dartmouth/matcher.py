@@ -73,7 +73,11 @@ def _negated_words(text: str) -> re.Pattern[str]:
         for item in re.findall(rf"\b{_SERVICE_ITEM}\b", negation.group(0), re.IGNORECASE)
     }
     # "No food" or "no meal" rules out every generic meal word. "No lunch" rules out only lunch.
-    words = _SERVICE_ITEM if items & {"food", "meal"} else rf"(?:{'|'.join(sorted(items))})s?"
+    words = (
+        rf"(?:{_SERVICE_ITEM}|brunch)"
+        if items & {"food", "meal"}
+        else rf"(?:{'|'.join(sorted(items))})s?"
+    )
     return re.compile(rf"\b{words}\b", re.IGNORECASE)
 
 
