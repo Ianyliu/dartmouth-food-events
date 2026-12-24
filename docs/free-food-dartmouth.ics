@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Term '27 Training Team Dinner
 DTSTART;TZID=America/New_York:20270104T171500
 DTEND;TZID=America/New_York:20270104T183000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:school-house-airtable-recai0C9feUvTT4gT-2027-01-04T17-15-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -58,7 +58,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  use\n\nSource: School House Airtable\, East Wheelock House\n\nWhy this was
   included: food or meal keyword in title\n\nFood availability is inferred 
  from the source listing\; verify details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:13 E Wheelock St\, Hanover\, NH 03755\, USA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -70,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:Donuts with the Dean
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T140000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:guarini-57386@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -85,7 +85,7 @@ DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
  y members\n\nSource: Guarini\n\nWhy this was included: food or meal keywor
  d in title\n\nFood availability is inferred from the source listing\; veri
  fy details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Anonymous Hall\, Guarini Commons
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Gender-Inclusive Council Winter Information Session
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T180000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:dartmouth-groups-1633973@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -117,7 +117,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   food-service wording\; food keyword near service context in summary\n\nFo
  od availability is inferred from the source listing\; verify details befor
  e attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -128,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Community Dinner
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:school-house-airtable-recTYe0hjqAYJSWlF-2027-01-07T17-30-00-05-00@free
  -food-dartmouth
 SEQUENCE:0
@@ -140,7 +140,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
  ood availability is inferred from the source listing\; verify details befo
  re attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
@@ -151,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:Camp Kesem General Body Dinner
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:dartmouth-groups-1634067@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -161,7 +161,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  amp Kesem Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: 
  food or meal keyword in title\n\nFood availability is inferred from the so
  urce listing\; verify details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Private Location (sign in to display)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -172,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:Interviewing with Practice
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T140000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:guarini-56798@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -187,7 +187,7 @@ DESCRIPTION:Original event page(s):\nhttps://guarinigrad.dartmouth.edu/eve
  i\n\nWhy this was included: explicit food-service wording\; food keyword n
  ear service context\n\nFood availability is inferred from the source listi
  ng\; verify details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:IR 155 - The Irving Institute for Energy & Society
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -199,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Vine
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T190000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:dartmouth-groups-1632069@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -208,7 +208,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Vine\n\nSponsor / organizer: Christian Union Vox\n\nSource: Dartmouth Gro
  ups\n\nWhy this was included: Free Food category\n\nFood availability is i
  nferred from the source listing\; verify details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Christian Union Vox
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -219,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Recharge & Reset 27W - Vision Boards
 DTSTART;TZID=America/New_York:20270111T153000
 DTEND;TZID=America/New_York:20270111T163000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:dartmouth-groups-1634247@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -229,7 +229,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
   Dartmouth\n\nSource: Dartmouth Groups\n\nWhy this was included: Free Food
   category\n\nFood availability is inferred from the source listing\; verif
  y details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Berry 178
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -240,7 +240,7 @@ BEGIN:VEVENT
 SUMMARY:All House Tibetan Monastics Dinner
 DTSTART;TZID=America/New_York:20270111T173000
 DTEND;TZID=America/New_York:20270111T190000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:east-wheelock-4dqeb51gh36j0i8qobda0vg7rt-google.com@free-food-dartmout
  h
 SEQUENCE:0
@@ -259,7 +259,7 @@ DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
  le\n\nWhy this was included: food or meal keyword in title\n\nFood availab
  ility is inferred from the source listing\; verify details before attendin
  g.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:?
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -271,7 +271,7 @@ BEGIN:VEVENT
 SUMMARY:Get It Done! 27W
 DTSTART;TZID=America/New_York:20270112T103000
 DTEND;TZID=America/New_York:20270112T120000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:dartmouth-groups-1634214@free-food-dartmouth
 SEQUENCE:0
 CLASS:PUBLIC
@@ -281,7 +281,7 @@ DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
  ource: Dartmouth Groups\n\nWhy this was included: Free Food category\n\nFo
  od availability is inferred from the source listing\; verify details befor
  e attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Berry 178
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -292,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Term '27 EW Community Dinner
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T193000
-DTSTAMP:20261223T174646Z
+DTSTAMP:20261224T173558Z
 UID:east-wheelock-6qiuid99cbpsdevrm7m77ts50e-google.com@free-food-dartmout
  h
 SEQUENCE:0
@@ -307,10 +307,54 @@ DESCRIPTION:Description:\n<ol><li dir="ltr"><p dir="ltr"><span>Name: Commu
   Wheelock House\n\nSource: East Wheelock House\n\nWhy this was included: f
  ood or meal keyword in title\n\nFood availability is inferred from the sou
  rce listing\; verify details before attending.
-LAST-MODIFIED:20261223T174646Z
+LAST-MODIFIED:20261224T173558Z
 LOCATION:Brace Commons\, Dartmouth College\, Hanover\, NH 03755\, USA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Get It Done! 27W
+DTSTART;TZID=America/New_York:20270113T103000
+DTEND;TZID=America/New_York:20270113T120000
+DTSTAMP:20261224T173558Z
+UID:dartmouth-groups-1634231@free-food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://dartmouthgroups.dartmouth.edu
+ /rsvp_boot?id=1634231\n\nDescription:\nGet It Done! with hanging and potte
+ d plants\n\nSponsor / organizer: Student Wellness Center at Dartmouth\n\nS
+ ource: Dartmouth Groups\n\nWhy this was included: Free Food category\n\nFo
+ od availability is inferred from the source listing\; verify details befor
+ e attending.
+LAST-MODIFIED:20261224T173558Z
+LOCATION:Berry 178
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://dartmouthgroups.dartmouth.edu/rsvp_boot?id=1634231
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SH Tea & Pup Therapy
+DTSTART;TZID=America/New_York:20270113T150000
+DTEND;TZID=America/New_York:20270113T160000
+DTSTAMP:20261224T173558Z
+UID:school-house-airtable-rec51TOqZaYPVuP3N-2027-01-13T15-00-00-05-00@free
+ -food-dartmouth
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:Original event page(s):\nhttps://airtable.com/appIAfygGZFs7eJr
+ 6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWWcuuQ/viwtqiEAmafxgvDfF/rec51TOqZaYPVuP3N?
+ date=2027-01-13\nhttps://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/
+ tblWCjX1JWEWWcuuQ\n\nSponsor / organizer: School House\n\nSource: School H
+ ouse Airtable\n\nWhy this was included: food or meal keyword in title\n\nF
+ ood availability is inferred from the source listing\; verify details befo
+ re attending.
+LAST-MODIFIED:20261224T173558Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://airtable.com/appIAfygGZFs7eJr6/shrSKjBHwNBId5Mjx/tblWCjX1JWEWW
+ cuuQ/viwtqiEAmafxgvDfF/rec51TOqZaYPVuP3N?date=2027-01-13
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 END:VCALENDAR
