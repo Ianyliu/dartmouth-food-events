@@ -11,8 +11,10 @@ FOOD_TERMS = re.compile(
     r"waffles?|pastr(?:y|ies)|doughnuts?|donuts?|bagels?)\b",
     re.IGNORECASE,
 )
+_SERVICE_ITEM = r"(?:food|meal|lunch|dinner|breakfast|snacks?|refreshments?)"
+_SERVICE_VERB = r"(?:provided|served|available|included|offered)"
 EXPLICIT_FOOD = re.compile(
-    r"\b(?:free|complimentary)\s+(?:food|meal|lunch|dinner|breakfast|snacks?|refreshments?)\b|"
+    rf"\b(?:free|complimentary)\s+{_SERVICE_ITEM}\b|"
     # "meet you down in Streeter basement for food" — food is the draw,
     # not a research topic; likewise "serving up a new snack".
     r"\bfor\s+(?:food|snacks?|refreshments?)\b|"
@@ -21,8 +23,7 @@ EXPLICIT_FOOD = re.compile(
     # than a bare "for coffee".
     r"\bfor\s+some\s+(?:food|snacks?|refreshments?|pastries|coffee|tea)\b|"
     r"\bserving\s+(?:up\s+)?(?:a\s+new\s+)?(?:food|snacks?|refreshments?)\b|"
-    r"\b(?:food|meal|lunch|dinner|breakfast|snacks?|refreshments?)\s+"
-    r"(?:will\s+be\s+|is\s+|are\s+)?(?:provided|served|available|included|offered)\b|"
+    rf"\b{_SERVICE_ITEM}\s+(?:will\s+be\s+|is\s+|are\s+)?{_SERVICE_VERB}\b|"
     r"\bcatered\s+(?:food|meal|lunch|dinner|breakfast)\b|"
     # "Wed Dec 2, 9:30 am -12:30 pm (with lunch at noon)" — the meal
     # is part of the event, not a break or a BYO note.
@@ -41,10 +42,15 @@ SERVICE_CONTEXT = re.compile(
     r"followed by|complete with)\b",
     re.IGNORECASE,
 )
+NEGATED_SERVICE = re.compile(
+    rf"\b(?:no\s+{_SERVICE_ITEM}\s+(?:(?:will\s+be|is|are)\s+)?|"
+    rf"{_SERVICE_ITEM}\s+(?:will\s+not\s+be|is\s+not|are\s+not)\s+)"
+    rf"{_SERVICE_VERB}\b",
+    re.IGNORECASE,
+)
 EXCLUSIONS = re.compile(
     r"\b(closed for lunch|bring your (?:own )?lunch|brown[ -]bag lunch|"
-    r"food will not be provided|no food (?:will be )?(?:provided|served)|"
-    r"refreshments will not be served|food systems?|food insecurity|food science|"
+    r"food systems?|food insecurity|food science|"
     r"dietary research|nutrition research)\b",
     re.IGNORECASE,
 )
@@ -63,19 +69,28 @@ def match_event(event: EventRecord) -> tuple[str, ...]:
     full_text = " ".join((event.title, event.summary, event.description)).strip()
     category_match = any(category.casefold() == "free food" for category in event.categories)
 
-    if EXCLUSIONS.search(full_text) and not category_match and not EXPLICIT_FOOD.search(full_text):
+    # "No food served" contains "food served". Only an independent offer
+    # may override an exclusion. Keep a boundary between the remaining words.
+    positive_text, negations = NEGATED_SERVICE.subn(".", full_text)
+    explicit = EXPLICIT_FOOD.search(positive_text)
+    if not category_match and not explicit and (negations or EXCLUSIONS.search(full_text)):
         return ()
 
     reasons: list[str] = []
     if category_match:
         reasons.append("Free Food category")
-    if EXPLICIT_FOOD.search(full_text):
+    if explicit:
         reasons.append("explicit food-service wording")
-    if FOOD_TERMS.search(event.title):
+    title, summary, description = event.title, event.summary, event.description
+    if negations:
+        title, summary, description = (
+            NEGATED_SERVICE.sub(".", field) for field in (title, summary, description)
+        )
+    if FOOD_TERMS.search(title):
         reasons.append("food or meal keyword in title")
-    elif _nearby_context(event.summary):
+    elif _nearby_context(summary):
         reasons.append("food keyword near service context in summary")
-    elif _nearby_context(event.description):
+    elif _nearby_context(description):
         reasons.append("food keyword near service context")
 
     return tuple(dict.fromkeys(reasons))
