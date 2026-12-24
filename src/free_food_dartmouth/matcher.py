@@ -65,6 +65,18 @@ def _nearby_context(text: str) -> bool:
     return False
 
 
+def _negated_words(text: str) -> re.Pattern[str]:
+    """Meal words that no longer count as evidence, given what the text rules out."""
+    items = {
+        item.casefold().rstrip("s")
+        for negation in NEGATED_SERVICE.finditer(text)
+        for item in re.findall(rf"\b{_SERVICE_ITEM}\b", negation.group(0), re.IGNORECASE)
+    }
+    # "No food" or "no meal" rules out every generic meal word. "No lunch" rules out only lunch.
+    words = _SERVICE_ITEM if items & {"food", "meal"} else rf"(?:{'|'.join(sorted(items))})s?"
+    return re.compile(rf"\b{words}\b", re.IGNORECASE)
+
+
 def match_event(event: EventRecord) -> tuple[str, ...]:
     full_text = " ".join((event.title, event.summary, event.description)).strip()
     category_match = any(category.casefold() == "free food" for category in event.categories)
@@ -73,7 +85,7 @@ def match_event(event: EventRecord) -> tuple[str, ...]:
     # may override an exclusion. Keep a boundary between the remaining words.
     positive_text, negations = NEGATED_SERVICE.subn(".", full_text)
     explicit = EXPLICIT_FOOD.search(positive_text)
-    if not category_match and not explicit and (negations or EXCLUSIONS.search(full_text)):
+    if not category_match and not explicit and EXCLUSIONS.search(full_text):
         return ()
 
     reasons: list[str] = []
@@ -83,8 +95,10 @@ def match_event(event: EventRecord) -> tuple[str, ...]:
         reasons.append("explicit food-service wording")
     title, summary, description = event.title, event.summary, event.description
     if negations:
+        negated_words = _negated_words(full_text)
         title, summary, description = (
-            NEGATED_SERVICE.sub(".", field) for field in (title, summary, description)
+            negated_words.sub(".", NEGATED_SERVICE.sub(".", field))
+            for field in (title, summary, description)
         )
     if FOOD_TERMS.search(title):
         reasons.append("food or meal keyword in title")
