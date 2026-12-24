@@ -196,3 +196,39 @@ def test_cocoa_in_title_matches() -> None:
     # 1:00-3:30 PM, Collis 211 per the flyer; FREE) serves hot cocoa
     # with a crafts social — the same kind of event.
     assert match_event(event("Cocoa and Crafts!"))
+
+
+def test_negated_service_is_not_an_offer() -> None:
+    for wording in (
+        "No food served.",
+        "No food will be provided.",
+        "NO FOOD PROVIDED",
+        "No food will be served.",
+        "No food\nwill be provided.",
+        "Food will not be provided.",
+        "Refreshments will not be served.",
+        "No lunch is available.",
+    ):
+        assert not match_event(event(wording)), wording
+        assert not match_event(event("Lecture", summary=wording)), wording
+        assert not match_event(event("Lecture", wording)), wording
+
+
+def test_negated_service_cannot_override_an_exclusion() -> None:
+    assert not match_event(event("Food Systems Talk", "No food provided. No food served."))
+    assert not match_event(event("Lunch Break", "No food served."))
+
+
+def test_separate_offer_survives_negation() -> None:
+    for description in (
+        "No food served during the talk. Lunch will be provided afterward.",
+        "Lunch will be provided beforehand. No food served during the talk.",
+    ):
+        assert "explicit food-service wording" in match_event(
+            event("Food Systems Talk", description)
+        )
+
+
+def test_free_food_category_preserves_only_genuine_reasons() -> None:
+    record = event("Lecture", "No food will be provided.", categories=("Free Food",))
+    assert match_event(record) == ("Free Food category",)
