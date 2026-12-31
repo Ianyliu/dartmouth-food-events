@@ -43,9 +43,13 @@ SERVICE_CONTEXT = re.compile(
     re.IGNORECASE,
 )
 NEGATED_SERVICE = re.compile(
-    rf"\b(?:no\s+{_SERVICE_ITEM}\s+(?:(?:will\s+be|is|are)\s+)?|"
-    rf"{_SERVICE_ITEM}\s+(?:will\s+not\s+be|is\s+not|are\s+not)\s+)"
-    rf"{_SERVICE_VERB}\b",
+    rf"\b(?:no\s+(?:(?:free|complimentary)\s+)?{_SERVICE_ITEM}\s+"
+    rf"(?:(?:will\s+be|is|are)\s+)?|"
+    rf"{_SERVICE_ITEM}\s+(?:will\s+not\s+be|won['\u2019]t\s+be|"
+    rf"is\s+not|are\s+not|isn['\u2019]t|aren['\u2019]t)\s+){_SERVICE_VERB}\b|"
+    # A standalone disclaimer is also a denial, not an offer. Require a
+    # punctuation/field boundary so "No food waste" remains a separate phrase.
+    rf"\bno\s+(?:(?:free|complimentary)\s+)?{_SERVICE_ITEM}\b(?=[ \t]*(?:[.!?;\n]|$))",
     re.IGNORECASE,
 )
 EXCLUSIONS = re.compile(
@@ -82,7 +86,7 @@ def _negated_words(text: str) -> re.Pattern[str]:
 
 
 def match_event(event: EventRecord) -> tuple[str, ...]:
-    full_text = " ".join((event.title, event.summary, event.description)).strip()
+    full_text = "\n".join((event.title, event.summary, event.description)).strip()
     category_match = any(category.casefold() == "free food" for category in event.categories)
 
     # "No food served" contains "food served". Only an independent offer
