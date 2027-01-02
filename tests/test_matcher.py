@@ -208,6 +208,13 @@ def test_negated_service_is_not_an_offer() -> None:
         "Food will not be provided.",
         "Refreshments will not be served.",
         "No lunch is available.",
+        "No free food will be provided.",
+        "No free food.",
+        "No free food",
+        "Lunch won't be provided.",
+        "Refreshments aren\u2019t available.",
+        "No complimentary lunch is available.",
+        "Lunch isn\u2019t provided.",
     ):
         assert not match_event(event(wording)), wording
         assert not match_event(event("Lecture", summary=wording)), wording
@@ -249,3 +256,18 @@ def test_negated_meal_keeps_other_food_in_title() -> None:
         assert match_event(event(title, "No lunch provided.")), title
     assert not match_event(event("Lunch Break", "No lunch provided."))
     assert not match_event(event("Brunch Break", "No food will be provided."))
+
+
+def test_extended_negation_respects_field_and_offer_boundaries() -> None:
+    assert not match_event(event("No free food", "Doors open at noon."))
+    assert not match_event(event("Lecture", "No free food", summary="Registration available."))
+    assert match_event(event("No food waste workshop"))
+    assert match_event(
+        event("Lecture", "No complimentary lunch is available. Pizza will be offered.")
+    )
+    assert match_event(event("Lecture", "No free food. Lunch will be provided afterward."))
+    assert match_event(event("Lecture", "No lunch provided; snacks will be served."))
+    assert match_event(event("Lecture", "No food will be provided, but pizza will be available."))
+    assert match_event(event("Lecture", "No free food.", categories=("Free Food",))) == (
+        "Free Food category",
+    )
